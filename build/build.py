@@ -28,7 +28,7 @@ def header(cur, solid=False):
     <a class="brand" href="index.html">Premamma<small>ప్రేమమ్మ</small></a>
     <nav class="nav-links nav-right" aria-label="More">
       {links(NAV_RIGHT, cur)}
-      <a class="nav-cta" href="book.html#copies">Get the Book</a>
+      <a class="nav-cta" href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener">Buy on Amazon</a>
     </nav>
     <button class="menu-btn" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
@@ -39,6 +39,7 @@ def header(cur, solid=False):
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     {links(all_items, cur)}
+    <a href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener" style="color:var(--gold)">Buy on Amazon ↗</a>
   </nav>
 </header>'''
 
@@ -51,6 +52,7 @@ FOOTER = '''<footer class="site-footer">
         <a class="email-link" href="mailto:rspremamma@gmail.com">rspremamma@gmail.com</a>
       </div>
       <div class="btn-row">
+        <a class="btn btn-ghost" href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener">Buy on Amazon ↗</a>
         <a class="btn btn-ghost" href="reviews.html">Write a review</a>
         <a class="btn btn-solid" href="contact.html">Send a message</a>
       </div>

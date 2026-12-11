@@ -118,7 +118,7 @@ HOME = f'''
         <div><p class="k">Publisher</p><p class="v">Navaratna Book House</p></div>
         <div><p class="k">Price</p><p class="v">₹399</p></div>
       </div>
-      <div class="btn-row"><a class="btn btn-solid" href="book.html">About the book</a><a class="btn btn-ghost" href="book.html#copies">Get a copy</a></div>
+      <div class="btn-row"><a class="btn btn-solid" href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener">Buy on Amazon ↗</a><a class="btn btn-ghost" href="book.html">About the book</a></div>
     </div>
   </div>
 </section>
@@ -251,6 +251,7 @@ BOOK = f'''
         <div><p class="k">Price</p><p class="v">₹399</p></div>
         <div><p class="k">ISBN</p><p class="v" style="font-size:19px">978-9-3878246-3-8</p></div>
       </div>
+      <div class="btn-row"><a class="btn btn-solid" href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener">Buy on Amazon ↗</a></div>
       <p class="body" style="font-size:14px">Cover concept &amp; visual design: Babu Dundrapelly, MFA · Printed by RK Digitals</p>
       <h2 class="display h-m" style="margin-top:20px">What the book holds</h2>
       <p class="body">This is Premamma’s life, told by Premamma: a childhood in Parumanchala in a family pushed to the margins; the fight to keep studying when girls were kept at home; a working life spent bringing other children into classrooms; the grief of losing a child and the determination that carried her other three to become an IPS officer, a professor and a doctor.</p>
@@ -270,9 +271,9 @@ BOOK = f'''
   <div class="wrap row" style="align-items:flex-start">
     <div class="stack">
       <p class="eyebrow">Get a copy</p>
-      <h2 class="display h-l">Copies from<br><em>6 December 2026</em></h2>
-      <p class="body"><strong style="color:var(--cream);font-weight:500">Price ₹399.</strong> The book is released on Sunday, 6 December 2026 in Hyderabad. To reserve copies — for yourself, a library, a school or an organisation — send us a message or email <a href="mailto:rspremamma@gmail.com">rspremamma@gmail.com</a> and the family will get back to you.</p>
-      <div class="btn-row"><a class="btn btn-solid" href="contact.html?subject=copies">Request copies</a><a class="btn btn-ghost" href="release.html">Release event</a></div>
+      <h2 class="display h-l">Available<br><em>now</em></h2>
+      <p class="body"><strong style="color:var(--cream);font-weight:500">Price ₹399.</strong> <em>Naayina Ichina Ungaram</em> is now on sale. Order online from Amazon with delivery to your door. For bulk copies — for a library, a school or an organisation — send us a message or email <a href="mailto:rspremamma@gmail.com">rspremamma@gmail.com</a>, or contact the publisher.</p>
+      <div class="btn-row"><a class="btn btn-solid" href="https://amzn.in/d/0gOhJFZ4" target="_blank" rel="noopener">Buy on Amazon ↗</a><a class="btn btn-ghost" href="contact.html?subject=copies">Bulk copies</a></div>
     </div>
     <div class="stack" style="gap:24px">
       <div class="event-card stack">
@@ -283,7 +284,7 @@ BOOK = f'''
         <div class="btn-row"><a class="btn btn-ghost" href="https://www.navaratnabookhouse.in" target="_blank" rel="noopener">navaratnabookhouse.in ↗</a><a class="btn btn-ghost" href="tel:+919848082432">Call the publisher</a></div>
       </div>
       <div class="event-card stack">
-        <p class="eyebrow" style="color:var(--muted-2)">Release in</p>
+        <p class="eyebrow" style="color:var(--muted-2)">Book release</p>
         {COUNTDOWN}
         <p class="body">Sundarayya Vignana Kendram, Bagh Lingampally, Hyderabad · 5:30 pm</p>
       </div>
